@@ -1,0 +1,12 @@
+{
+  "name": "KC Construction",
+  "short_name": "KC Construction",
+  "description": "Plastering & electrical contractors, Dublin.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#f3efe6",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

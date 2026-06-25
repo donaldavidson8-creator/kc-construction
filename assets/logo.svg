@@ -1,0 +1,11 @@
+<svg width="328" height="72" viewBox="0 0 328 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KC Construction — Plastering and Electrical">
+  <!-- Monogram badge -->
+  <rect x="1" y="1" width="70" height="70" rx="15" fill="#141414"/>
+  <!-- accent corner notch -->
+  <path d="M56 1H56C64.28 1 71 7.72 71 16V16L56 1Z" fill="#F25C26"/>
+  <!-- KC monogram -->
+  <text x="36" y="48" text-anchor="middle" font-family="'Clash Display','Arial Black','Arial',sans-serif" font-size="34" font-weight="700" letter-spacing="-1" fill="#F3EFE6">KC</text>
+  <!-- Wordmark -->
+  <text x="90" y="33" font-family="'Clash Display','Arial Black',sans-serif" font-size="24.5" font-weight="700" letter-spacing="0.4" fill="#141414">KC CONSTRUCTION</text>
+  <text x="91" y="52" font-family="'Satoshi','Arial',sans-serif" font-size="11" font-weight="600" letter-spacing="3.3" fill="#5a564e">PLASTERING · ELECTRICAL</text>
+</svg>
